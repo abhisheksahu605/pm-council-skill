@@ -1,6 +1,6 @@
 # PM Council
 
-A Claude skill that runs a structured debate among senior PM personas, including a Red Team, and ends in a testable decision spec.
+A Claude skill that debates what to build with senior PM personas, including a Red Team, then takes it through Architect, Dev and QA with approval gates.
 
 ## Install
 
@@ -14,6 +14,8 @@ Start a new chat and type:
 
 > Run the PM Council on: <your idea, target user, constraints>
 
+Only want the decision? Add "stop after the Decision Spec".
+
 ## What you get
 
 - The decision, and why the runner-up lost
@@ -22,4 +24,14 @@ Start a new chat and type:
 - Metrics with success and kill thresholds
 - Risks, open decisions and a short debate log
 
-The council stops for your approval before anything is built.
+## The gates
+
+| Gate | Passes when |
+|---|---|
+| G0 | You approve the decision spec |
+| G1 | The design is reviewed against the spec |
+| G2 | Tests are green and lint is clean |
+| G3 | QA finds no open serious defects |
+| G4 | You accept it after real use |
+
+Building and testing need code execution. Anything that could not be run is marked untested.
