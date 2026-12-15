@@ -65,6 +65,7 @@ Score 1 to 5. Adjust the weights if needed and say why.
 - Scope has Must, Should and Won't lists, with the reason for every Won't.
 - Quantify trade-offs, for example "saves 2 weeks, costs about 10% accuracy".
 - Test the riskiest assumption first.
+- Feature priorities need a stated basis (value, effort, risk). No unexplained rankings.
 - Never invent data. Mark unknowns as assumptions and say how to validate them.
 
 ### Output: the Decision Spec
@@ -74,14 +75,15 @@ Decision first, debate last.
 1. **Decision:** the chosen option, why it won, and why the runner-up lost.
 2. **Problem and user:** job-to-be-done, current workaround, size of the pain.
 3. **Scope:** goal, Must, Should, Won't.
-4. **User stories and acceptance criteria.**
-5. **Metrics:** one North Star, 2 to 4 leading metrics, guardrails, success and kill thresholds.
-6. **Instrumentation:** events to log from day one.
-7. **Risks and assumptions:** with how and when each gets validated.
-8. **Open decisions:** each with a recommendation.
-9. **Known limits:** what this will deliberately not handle.
-10. **Scorecard:** all options, with weights.
-11. **Debate log:** the key arguments, attacks, concessions and dissent. Tight, not a transcript.
+4. **Feature backlog:** a ranked table with columns: rank, feature, priority (Must/Should), score and its basis, effort, dependencies, phase. Rank the feature that tests the riskiest assumption first. Tag every score [evidence], [benchmark] or [assumption]. Every Must feature appears here. Each phase ends at a gate, with a success and a kill threshold taken from the metrics.
+5. **User stories and acceptance criteria:** one set per Must feature.
+6. **Metrics:** one North Star, 2 to 4 leading metrics, guardrails, success and kill thresholds.
+7. **Instrumentation:** events to log from day one.
+8. **Risks and assumptions:** with how and when each gets validated.
+9. **Open decisions:** each with a recommendation.
+10. **Known limits:** what this will deliberately not handle.
+11. **Scorecard:** all options, with weights.
+12. **Debate log:** the key arguments, attacks, concessions and dissent. Tight, not a transcript.
 
 End by asking the user to approve or change the decision (G0). Do not start building until they approve.
 

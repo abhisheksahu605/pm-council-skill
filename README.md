@@ -20,6 +20,7 @@ Only want the decision? Add "stop after the Decision Spec".
 
 - The decision, and why the runner-up lost
 - Must / Should / Won't scope
+- A ranked feature backlog with effort, dependencies and phases
 - Given/When/Then acceptance criteria
 - Metrics with success and kill thresholds
 - Risks, open decisions and a short debate log
